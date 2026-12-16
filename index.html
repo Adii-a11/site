@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#16051f" />
+  <title>For Richa ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito:wght@400;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="loader" class="loader">
+    <div class="loader-heart">R</div>
+    <p>Making something from the heart...</p>
+  </div>
+
+  <canvas id="three-canvas" aria-hidden="true"></canvas>
+  <div id="petal-field" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="brand" href="#home">Richa <span>♡</span></a>
+    <button id="musicToggle" class="music-toggle" type="button" aria-label="Toggle music">
+      <span class="music-bars"><i></i><i></i><i></i></span>
+      <span>Darkhaast</span>
+    </button>
+  </nav>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-glow"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">a little letter for you</p>
+        <h1>Richa,<br><em>I am so sorry.</em></h1>
+        <p class="hero-text">I know I hurt you. Thank you for still listening, still caring, and giving me the chance to be honest and do better.</p>
+        <a class="scroll-button" href="#sorry">
+          <span>Read my heart</span>
+          <b>↓</b>
+        </a>
+      </div>
+
+      <div class="hero-art" aria-label="Romantic teddy bear and flowers">
+        <div class="photo-ribbon">you are still my favourite person</div>
+        <div class="bouquet" aria-hidden="true">
+          <span class="flower f1">🌹</span><span class="flower f2">🌸</span>
+          <span class="flower f3">🌹</span><span class="flower f4">🌷</span>
+          <span class="flower f5">🌸</span>
+          <span class="flower f6">🌹</span><span class="flower f7">🌹</span>
+        </div>
+        <div class="teddy">
+          <span class="ear left"></span><span class="ear right"></span>
+          <span class="teddy-eye el"></span><span class="teddy-eye er"></span>
+          <div class="snout"><span></span></div><span class="bow"></span>
+          <div class="love-sign">I love you ❤️</div>
+        </div>
+        <div class="chocolates">
+          <div class="dairy-milk"><small>Cadbury</small><strong>Dairy<br>Milk</strong></div>
+          <span>🍫</span>
+        </div>
+      </div>
+
+      <div class="floating-emoji e1">❤️</div><div class="floating-emoji e2">🥺</div>
+      <div class="floating-emoji e3">✨</div><div class="floating-emoji e4">🌹</div>
+    </section>
+
+    <section id="sorry" class="section sorry-section">
+      <div class="letter-card">
+        <span class="stamp">Sorry</span>
+        <p class="eyebrow">from the bottom of my heart</p>
+        <h2>I’m genuinely sorry, Richa.</h2>
+        <p>I made mistakes and chose the wrong words. I hid the truth, even when the truth deserved to be spoken with courage.</p>
+        <p>You deserved honesty from the beginning. Today I am saying everything clearly, because you matter more to me than my ego, fear, or excuses.</p>
+        <p class="promise">I promise to listen better, be honest, and earn back your trust—one day at a time. 🤍</p>
+      </div>
+    </section>
+
+    <section class="section gift-section">
+      <p class="eyebrow">a few things I brought for you</p>
+      <h2>Because you deserve softness.</h2>
+      <div class="gift-grid">
+        <article class="gift-card"><div class="gift-icon">🧸</div><h3>A teddy for you</h3><p>for all the times I can't be beside you to hold you.</p></article>
+        <article class="gift-card"><div class="gift-icon">🌹</div><h3>A garden of roses</h3><p>because even a thousand flowers are not enough.</p></article>
+        <article class="gift-card"><div class="gift-icon">🍫</div><h3>Your chocolates</h3><p>sweet, just like the smile you give me.</p></article>
+      </div>
+    </section>
+
+    <section id="quiz" class="section quiz-section">
+      <div class="quiz-heading">
+        <p class="eyebrow">just one tiny challenge</p>
+        <h2>How much do you remember? 🥰</h2>
+        <p>Every correct answer sends some roses your way.</p>
+      </div>
+      <div class="quiz-shell">
+        <div class="progress-track"><span id="progress"></span></div>
+        <p id="questionNumber" class="question-number">Question 1 of 5</p>
+        <h3 id="questionText"></h3>
+        <div id="options" class="options"></div>
+        <div id="feedback" class="feedback" role="status"></div>
+      </div>
+    </section>
+
+    <section class="section final-section">
+      <div class="memory-card">
+        <div class="memory-photo">
+          <div class="photo-placeholder">
+            <span class="placeholder-heart">♡</span>
+            <b>Richa</b>
+          </div>
+        </div>
+        <div class="memory-copy">
+          <p class="eyebrow">one last thing</p>
+          <h2>I love you, Richa.<br>Still choosing you.</h2>
+          <p>You deserve honesty, patience, and someone who will never stop trying for you. Richa, I am sorry for every mistake, and I will keep choosing you because you deserve that love.</p>
+          <div class="signature">Always yours, <strong>Adii</strong> ❤️</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="roseRain" class="rose-rain" aria-hidden="true"></div>
+
+  <iframe id="songFrame" class="song-frame" title="Darkhaast" src="https://www.youtube.com/embed/uIZMKRzxH5E?enablejsapi=1&rel=0" allow="autoplay; encrypted-media" loading="lazy"></iframe>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
